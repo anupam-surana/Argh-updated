@@ -935,7 +935,7 @@
         };
 
         try {
-            await fetch('https://script.google.com/macros/s/AKfycbwSvVcv80GyNzDlQHpapTmTXzCL7lg97oydOz0CO7csLcfm1MvDpOtKyGU08omckix2mA/exec', { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(sheetRow) });
+            await fetch('https://script.google.com/macros/s/AKfycbyyb9agIS1hFfP8FsElzmOb-96EPFu8AWS7B-KEH87WLur2BmyK9CMVSBAYloo98HgG/exec', { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(sheetRow) });
             msgEl.textContent = 'Submission recorded.';
         } catch (_) { msgEl.textContent = 'Saved locally.'; }
         await new Promise(r => setTimeout(r, 700));
@@ -3016,7 +3016,7 @@ On Thu, Feb 26, 2026 at 5:51 PM argh chakraborty <vistargh@gmail.com> wrote:
 
             try {
                 // Google Apps Script endpoint configured
-                const response = await fetch('https://script.google.com/macros/s/AKfycbwSvVcv80GyNzDlQHpapTmTXzCL7lg97oydOz0CO7csLcfm1MvDpOtKyGU08omckix2mA/exec', {
+                const response = await fetch('https://script.google.com/macros/s/AKfycbyyb9agIS1hFfP8FsElzmOb-96EPFu8AWS7B-KEH87WLur2BmyK9CMVSBAYloo98HgG/exec', {
                     method: 'POST',
                     mode: 'no-cors',
                     headers: {
